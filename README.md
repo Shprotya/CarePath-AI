@@ -31,4 +31,6 @@ uv run main.py
 > [!IMPORTANT]
 > if you ever install a package with `uv add <package_name>`
 > **Run `uv sync` to synchronize current project dependencies**
+> PLEASE inject `CONVENTIONS.md` into chat context when prompting, so that LLMs are spot on when writing the code, constantly referring to this file as "the source of truth". Use in conjunction with `system_prompt.md`
+> *Feel free to change as required*
 >
