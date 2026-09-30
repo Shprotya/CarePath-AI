@@ -1,304 +1,197 @@
-﻿https://claude.ai/share/e8ba4b92-fd56-4f85-85be-e1b634903866
+# CarePath AI
 
-**CarePath AI**
+*A concept for digitising school-based medical care in Ireland. By Yelyzaveta (Lisa) Kareieva. Developed for the itag AtlanTec AI Challenge 2026.*
 
+> **In one sentence:** CarePath AI gives Irish schools the legal infrastructure (the letters, the forms, the records and the reminders) that makes it safe and easy for them to say yes to a child's health needs.
 
-_GitHub: CapePath-AI_
+---
 
+## 1. The problem
 
-# **1\. Problem Definition**
+In Ireland, thousands of children need medication during the school day. The current system is paper-based, manual and broken at several points:
 
+- Parents fill out the same Board of Management (BoM) request and indemnity form from scratch every year, with no guidance, no template and no confirmation that it was received.
+- There is no standard digital way to communicate a child's care needs to the specific authorised person at school.
+- Teachers and SNAs rely on memory or informal phone alarms, and both fail regularly in a busy classroom.
+- The national phone ban (Circular 0044/2025) removed the last informal workaround: a phone alarm in the child's bag.
+- When a dose is missed, there is no record, no escalation and no notification to the parent.
 
-**Have we defined a problem, requirements, and a solution that satisfies them?**
+> **The founding insight:** a child in Donegal Town carries her phone to school with an alarm set because her teacher forgets. Phones are banned. The school previously refused to store emergency medication. The family has filled in the same paper form three times, and nothing has changed.
 
+### Why existing tools don't solve it
 
-Yes. The problem is specific, personally experienced, legally grounded, and unsolved by any existing Irish platform.
+- **Aladdin**, the dominant school management system in Ireland, handles attendance and communications, but has no medication management, no care plan workflow and no reminder system for SNAs.
+- No Irish app digitises the BoM request, indemnity and care plan into a single workflow.
+- No tool guides a principal through the legal steps required before a volunteer can be assigned.
 
+---
 
-## **The core problem**
+## 2. The solution
 
+CarePath AI is a multi-role, legally compliant platform that digitises the full administrative lifecycle of school-based medical care: from the parent's first request to the SNA's daily confirmation.
 
-In Ireland, thousands of children require medication during the school day. The current system for managing this is entirely paper-based, manually operated, and structurally broken at multiple points:
+**What makes it different from earlier attempts:**
 
+- The AI **never reads, interprets or paraphrases medical documents.** The parent types all medical instructions word for word from the doctor's letter.
+- The AI drafts **administrative and legal communication** only: the BoM letter, follow-up letters and incident notes.
+- **Every AI output needs human approval** before anything is sent or saved.
+- The platform follows the actual Irish workflow: parent request → BoM review → volunteer assignment → care plan activation → daily reminders → confirmation log.
 
-- Parents fill out the same Board of Management request and indemnity form every single year from scratch, with no guidance, no template, and no confirmation that it was received or acted upon.
-- There is no standardised digital way to communicate a child's care needs to the specific authorised person at school.
-- Teachers and SNAs rely on memory or informal phone alarms - both of which fail regularly in a busy classroom environment.
-- The national phone ban (Circular 0044/2025) has removed the last informal workaround many children were using: a phone alarm in their bag.
-- When a dose is missed there is no record, no escalation, and no notification to the parent.
+---
 
+## 3. Who uses it
 
-| **Real case** | The founding insight: a child in Donegal Town carries her phone to school with an alarm set because her teacher forgets. Phones are banned. The school previously refused to store emergency medication. The family has filled in the same paper form three times. Nothing has changed. |
-| ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Persona | Who they are | What they need |
+| --- | --- | --- |
+| **Parent / Guardian** | Primary user. Child has daily or emergency medication needs. Not legally trained. | Simple upload, guided form generation, clear status updates, confidence their child is safe. |
+| **School Principal** | Gatekeeper. Coordinates BoM approval, finds a volunteer, confirms training. | A dashboard of pending requests, clear steps, one-click volunteer assignment. |
+| **SNA / Volunteer Teacher** | Daily care giver. Legally a volunteer. | A timed alert, a clear care card, one button to confirm a dose, emergency instructions always visible. |
+| **Board of Management** | Employer and legal authority. Authorises medication, notifies insurers, keeps records. | A digital archive of signed indemnity forms, training logs and administration records. |
 
+---
 
-## **Why existing tools do not solve this**
+## 4. How AI is used
 
+The AI solves real administrative problems that currently cost parents hours and cause schools to delay or refuse care.
 
-- Aladdin (the dominant school management system in Ireland) handles attendance and communications but has no medication management, no care plan workflow, and no reminder system for SNAs.
-- No Irish app currently digitises the BoM request, indemnity, and care plan into a single workflow.
-- No tool exists that guides a principal through the legal steps required before a volunteer can be assigned.
+> **Legal boundary:** the AI never reads, summarises or paraphrases a prescription or diagnosis. This avoids GDPR special category data concerns and ensures only exact, doctor-written instructions reach the school.
 
+1. **BoM letter generator.** The parent answers a short guided questionnaire (child's name, medication, timing, what happens if a dose is missed, emergency contacts). The AI drafts a formal letter in the language Irish school policy requires, ready to send in one click.
+2. **Care card formatter.** The parent types the doctor's instructions verbatim. The AI formats them into a clean, colour-coded one-page card: what to give, when, what to watch for, what to do in an emergency. It formats and presents, it does not interpret. The parent approves it first.
+3. **Follow-up letter generator.** If the BoM hasn't replied within a set number of days, the AI drafts a polite, formal follow-up for the parent to send, keeping the paper trail intact.
+4. **Escalation incident report.** If a dose is missed and the principal is notified, the AI drafts a short incident report for the BoM records.
 
-# **2\. The Solution**
+---
 
+## 5. How it works, step by step
 
-CarePath AI is a multi-role, legally compliant platform that digitises and automates the full administrative lifecycle of school-based medical care in Ireland - from the parent's first request to the SNA's daily confirmation.
+**Phase 1: Parent onboarding**
 
+1. The parent registers: their details, the child's name and date of birth, GP details, two emergency contacts. No diagnosis and no prescription text at this stage.
+2. The parent gives explicit GDPR consent via a clear checkbox stating what data is collected, why, how long it is held and that it can be deleted at any time.
+3. The parent types the medication instructions exactly as the GP wrote them and attaches the original prescription. The AI does not read the attachment. It is stored for the human reviewer only.
+4. The AI generates the BoM request letter and combined indemnity form, pre-filled. The parent edits the letter and digitally signs the indemnity.
 
-**The key distinction from all previous attempts at this problem:**
+**Phase 2: BoM review**
 
+5. The request goes to the principal's dashboard. The parent sees a live tracker: *Submitted → BoM reviewing → Volunteer assigned → Care plan active.*
+6. The principal reviews the request and GP document, confirms BoM authorisation, selects a willing volunteer and confirms training. A training timestamp is logged.
 
-- The AI does not read, interpret, or paraphrase medical documents. All medical instructions are typed by the parent word-for-word from their doctor's letter.
-- The AI drafts administrative and legal communication - the BoM letter, the follow-up letters, the annual renewal reminder - which is clearly legal and adds enormous value.
-- Every AI output requires human approval before anything is sent or saved.
-- The platform is built around the actual Irish legal workflow: parent request → BoM review → volunteer assignment → care plan activation → daily reminders → confirmation log.
+**Phase 3: Care plan activation**
 
+7. The volunteer is notified, views the care card and confirms they've read it. The care plan becomes active.
+8. The parent's tracker updates to *Active*, showing the assigned person and confirmed medication times.
 
-| **Pitch line** | CarePath AI does not make teachers do a job they are not required to do. It gives the school the legal infrastructure - the letters, the forms, the records, the reminders - that makes it safe and easy for them to say yes. |
-| -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+**Phase 4: Daily operation**
 
+9. At the scheduled time, the SNA gets an alert (child's name, what to give, notes). They administer the dose and tap **Confirm**, which logs a timestamp.
+10. The parent gets a quiet notification, e.g. *"Medication confirmed at 12:04pm."* Parents only hear more if something goes wrong.
+11. If there is no confirmation within 10 minutes, a second alert is sent. After 20 minutes, the principal is alerted. If still unresolved, the parent is notified. At each stage the AI drafts an incident note.
 
-# **3\. Motivation - Why This?**
+**Phase 5: Emergency**
 
+12. The SNA always has an **Emergency** button showing the parent's exact instructions in large text, a one-tap call to the parent's emergency contact, and a second button to call 112.
 
-What are we motivated to solve, and why?
+---
 
+## 6. Tech stack
 
-- This problem is personal. The founding team has direct experience of a family member whose medication needs were not being met at school due to the broken paper system.
-- The phone ban introduced in 2025 made a bad situation worse by removing the only informal workaround families had.
-- Ireland has a documented housing crisis - but it also has a documented care gap for children with medical needs in schools. This is a societal problem with a clear AI-powered solution.
-- The hackathon theme is Human Intelligence Driving Transformative Innovation - this is precisely that. AI amplifies human care, it does not replace it.
-- No one on the market has built this. The gap is real, verified, and legally understood.
+| Layer | Technology | Why |
+| --- | --- | --- |
+| Frontend | React (web) + React Native (mobile) | Single codebase, familiar to most developers, fast prototyping |
+| Backend | Python + Flask | Simple, well documented |
+| AI engine | Claude API (Anthropic) | Strong at document drafting and instruction following |
+| Database | SQLite (prototype) → PostgreSQL (production) | Zero setup for a prototype; PostgreSQL for scale |
+| Notifications | APScheduler + SMTP email (prototype) | No extra services needed |
+| File storage | Local filesystem (prototype) → Google Cloud Storage | Scales with production |
+| Authentication | Email + password (prototype) | Keeps the prototype simple |
+| Hosting | Google Cloud Platform | Free credits; easy to demo live |
 
+---
 
-# **4\. Key User Personas**
+## 7. Business model
 
+**Target customer:** Irish primary and secondary schools, or the patron bodies that manage groups of schools (CPSMA, Educate Together, ETBs). This is a B2B institutional sale, not a consumer app.
 
-| **Persona**             | **Who they are**                                                                                              | **What they need from the app**                                                                                                     |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Parent / Guardian       | Primary user. Has a child with daily or emergency medication needs. Not legally trained.                      | Simple upload, guided form generation, clear status updates, confidence their child is safe.                                        |
-| School Principal        | Gatekeeper. Must coordinate BoM approval, find a volunteer, confirm training. Legally responsible day-to-day. | A dashboard that shows pending requests, clear steps to follow, one-click assignment of volunteers.                                 |
-| SNA / Volunteer Teacher | The daily care giver. Legally a volunteer. Takes on duty of care when they agree.                             | A simple daily alert at the right time, a clear care card, one button to confirm dose given, emergency instructions always visible. |
-| Board of Management     | Employer and legal authority. Must authorise medication, notify insurers, keep records.                       | A digital archive of signed indemnity forms, training logs, and administration records they can show to insurers.                   |
+**Revenue**
 
+- **School subscription:** €300–€600 per school per year, covering unlimited child profiles, all AI features, secure hosting and annual renewal automation.
+- **Patron body licensing:** €5,000–€15,000 per year for a body managing 20+ schools under one contract.
+- **Future:** an integration API for Aladdin and other school systems, charged as a per-school add-on.
 
-# **5\. How AI Is Used - Legally and Meaningfully**
+**Why schools would pay:** it reduces the principal's administrative burden, gives insurers a digital paper trail, reduces legal exposure, and helps schools say yes to families they currently have to turn away.
 
+**Market size:** roughly 3,300 primary and 730 secondary schools in Ireland. At an average of €400 per school, that is about €1.6 million per year in Ireland alone, before expanding to markets like the UK (around 24,000 schools).
 
-The AI in CarePath AI is not decorative. It solves real administrative problems that currently cost parents hours and cause schools to delay or refuse care.
+---
 
+## 8. Scalability
 
-| **Legal boundary** | The AI never reads, summarises, or paraphrases a medical prescription or diagnosis. This avoids GDPR Special Category Data processing concerns and ensures that only exact, doctor-written instructions reach the school. |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+- The Flask backend can be containerised with Docker and deployed on Google Cloud Run, scaling automatically with traffic.
+- The Claude API scales with usage, with no infrastructure to manage.
+- SQLite converts to PostgreSQL with minimal code changes.
+- The multi-role dashboard (parent / principal / SNA / BoM) is already built for institutional use, so adding schools is a configuration change, not a rebuild.
+- The same platform suits other countries with similar voluntary medication frameworks, such as the UK, Australia and Canada.
+- For production: FastAPI with an Angular or Next.js frontend.
 
+---
 
-## **AI Feature 1 - BoM Letter Generator**
+## 9. Legal requirements
 
+### GDPR
 
-The parent answers a short guided questionnaire: child's name, what medication is needed, when, what happens if missed, emergency contacts. The AI drafts a formal, legally correct letter to the Board of Management - in the exact language Irish school policy requires - ready to send in one click. No legal knowledge required from the parent.
+| Requirement | What the app must do |
+| --- | --- |
+| Explicit consent | An unticked checkbox at registration stating exactly what data is collected, why, how long it is kept and who can see it. Not buried in terms and conditions. |
+| Special category data | Child health data falls under GDPR Article 9. It can only be collected with explicit parental consent for a stated purpose. |
+| Data minimisation | Collect only what is necessary: medication name, dose, timing and emergency steps. No diagnosis unless it directly affects care. |
+| Right to erasure | A visible button lets a parent delete their child's profile and all associated data at any time. |
+| Retention | Data is deleted 30 days after the profile is deactivated or deletion is requested. |
+| No AI medical interpretation | The AI never reads, paraphrases or summarises the prescription. The original is stored as-is for the human BoM reviewer. |
+| Age of digital consent | 16 in Ireland. All children on the platform are under 16, so parental consent is mandatory for every profile. |
+| EU data storage | All data is hosted on EU servers (GCP Dublin region). |
 
+### EU AI Act: minimal risk positioning
 
-## **AI Feature 2 - Care Card Formatter**
+| Requirement | How CarePath AI complies |
+| --- | --- |
+| Transparency | Every AI-generated letter is labelled: *"This letter was drafted by AI. Please review carefully before sending."* |
+| Human oversight | No AI output takes effect until a parent, principal or SNA clicks Approve. |
+| No medical decision-making | The AI never decides, recommends or interprets medication. It formats instructions written by a registered GP. |
+| No manipulation of vulnerable groups | No dark patterns and no urgency manipulation. |
 
+### Irish school policy
 
-The parent types the doctor's exact instructions verbatim. The AI formats this into a clean, colour-coded one-page care card with clear sections: what to give, when, what to watch for, what to do in an emergency. The AI is formatting and presenting, not interpreting. The parent approves before it is sent.
+- The combined BoM request and indemnity form must match the format Irish schools use (based on CPSMA/IPB insurance requirements).
+- No staff member is obligated to participate; the volunteer workflow is genuinely opt-in.
+- Training confirmation is logged before the care plan activates (DES Circular 0030/2014).
+- Every administration of medication is timestamped, satisfying written record requirements.
+- Emergency instructions shown to the SNA are the parent's exact words from the GP letter, with no AI rewording.
 
+### What data is collected
 
-## **AI Feature 3 - Follow-Up Letter Generator**
+| Collected | Not collected |
+| --- | --- |
+| Child's full name, date of birth, school and class | Diagnosis or condition name (unless essential to the emergency procedure) |
+| Parent/guardian name, email, phone | Any data not needed for the care plan |
+| Two emergency contacts; GP name and phone | Data shared with third parties or advertisers |
+| Medication name, dose, timing, symptoms to watch for and emergency procedure, all typed from the GP letter | Parent's financial information |
+| GP letter as an attachment, for human BoM review only | Biometric data; anything the AI has read or paraphrased from the GP letter |
 
+---
 
-If the BoM has not responded within a set number of days, the AI drafts a polite, formal follow-up letter for the parent to send. This removes the awkward burden of chasing the school and ensures the paper trail is maintained.
+## 10. Prototype scope
 
-
-## **AI Feature 4 - Escalation Incident Report**
-
-
-If a dose is missed and the principal is notified, the AI automatically drafts a brief incident report for the BoM records. This satisfies the legal requirement for written records and removes administrative burden from the principal.
-
-
-# **6\. Full Application Flow**
-
-
-## **Phase 1 - Parent onboarding**
-
-
-Step 1: Parent registers with: full name, email, phone number, home address, child's full name and date of birth, GP name and phone number, two emergency contact numbers. No diagnosis, no prescription text at this stage.
-
-
-Step 2: Parent explicitly provides GDPR consent - a clear checkbox stating exactly what data is collected, why, how long it is held, and that it can be deleted at any time. This is mandatory before proceeding.
-
-
-Step 3: Parent types the medication instructions exactly as written by the GP. They attach the original prescription as a photo or PDF for the BoM to verify. The AI does not read this attachment - it is stored securely as proof for the human reviewer.
-
-
-Step 4: AI generates the BoM request letter and the combined indemnity form, pre-filled with the parent's registration details and the typed instructions. The parent reads and edits the letter in a text box, then digitally signs the indemnity form. 
-
-
-## **Phase 2 - BoM review**
-
-
-Step 5: The parent submits the letter and signed indemnity. It goes to the principal's dashboard. The parent sees a live status tracker: Submitted → BoM reviewing → Volunteer assigned → Care plan active.
-
-
-Step 6: The principal reviews the request and the attached GP document. They confirm the BoM has authorised the request. They select a willing volunteer (SNA or teacher) from a list of staff. They mark that the volunteer has received adequate training. A training confirmed timestamp is logged.
-
-
-## **Phase 3 - Care plan activation**
-
-
-Step 7: The assigned SNA or volunteer receives a notification to join the case. They download the app, view the care card, and confirm they have read it. The care plan is now active.
-
-
-Step 8: The status tracker on the parent's side updates to Active - reminders starting. The parent sees the name of the assigned person and the confirmed medication times.
-
-
-## **Phase 4 - Daily operation**
-
-
-Step 9: At the scheduled time each day, the assigned SNA receives an alert: the child's name, what to give, any notes from the care card. They administer the dose. They tap Confirm - a digital timestamp is logged automatically.
-
-
-Step 10: The parent receives a quiet notification: Medication confirmed at 12:04pm by \[SNA name\]. No news is good news. Parents only hear if something goes wrong.
-
-
-Step 11: If the SNA does not confirm within 10 minutes of the scheduled time, a second alert is sent. If still not confirmed after 20 minutes, the principal receives an escalation alert. If still not resolved, the parent is notified. At each escalation stage, the AI drafts an incident note for the record.
-
-
-## **Phase 5 - Emergency**
-
-
-Step 12: The SNA always has an Emergency button on their dashboard. Tapping it shows the emergency instructions exactly as typed by the parent from the doctor's letter - in large, clear text. A one-tap call button connects them directly to the parent's emergency contact. A second button calls 112.
-
-
-# **7\. Tech Stack**
-
-
-| **Layer**      | **Technology**                                | **Why**                                                        |
-| -------------- | --------------------------------------------- | -------------------------------------------------------------- |
-| Frontend       | React (web) + React Native (mobile)           | Single codebase, familiar to most developers, fast prototyping |
-| Backend        | Python + Flask                                | Simple, well-documented, easy for a student team               |
-| AI engine      | Claude API (Anthropic)                        | Best-in-class for document drafting and instruction following  |
-| Database       | SQLite (MVP) → PostgreSQL (production)        | SQLite requires zero setup for hackathon; PostgreSQL for scale |
-| Notifications  | APScheduler + SMTP email (MVP)                | No extra services needed; free and reliable for demo           |
-| File storage   | Local filesystem (MVP) → Google Cloud Storage | \$300 GCP credits provided by hackathon organisers             |
-| Authentication | Email + password (MVP)                        | Keep it simple for the prototype                               |
-| Hosting        | Google Cloud Platform (GCP)                   | Free credits provided; easy to demo live                       |
-
-
-# **8\. Business Model - How We Make Money**
-
-
-## **Target customer**
-
-
-Irish primary and secondary schools, or the patron bodies that manage groups of schools (such as CPSMA, Educate Together, ETBs). This is a B2B institutional sale, not a consumer app.
-
-
-## **Revenue model**
-
-
-- School subscription: €300-€600 per school per year. Covers unlimited child profiles, all AI features, secure data hosting, and annual renewal automation.
-- Patron body licensing: €5,000-€15,000 per year for a patron body managing 20+ schools under one contract.
-- Future: integration API for Aladdin and other school management systems - charged as a per-school add-on.
-
-
-## **Why schools will pay**
-
-
-The app reduces the principal's administrative burden significantly. It provides a digital paper trail that satisfies their insurer. It reduces the school's legal exposure. It helps them say yes to families they currently have to turn away.
-
-
-| **Market size** | There are approximately 3,300 primary schools and 730 secondary schools in Ireland. At €400/school average, the total addressable market in Ireland alone is approximately €1.6 million per year. Expansion to the UK (24,000 schools) multiplies this significantly. |
-| --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-
-
-# **9\. Scalability**
-
-
-- The Python/Flask backend can be containerised with Docker and deployed on Google Cloud Run - scales automatically with traffic at no fixed cost.
-- The Claude API scales with usage - no infrastructure to manage.
-- SQLite for the MVP converts to PostgreSQL with minimal code changes when needed.
-- The multi-role dashboard architecture (parent / principal / SNA / BoM) is already built for institutional use - adding more schools is a configuration change, not a rebuild.
-- The same platform works for any country with a similar voluntary medication administration framework - UK, Australia, and Canada are natural expansion markets.
-- For production: move to FastAPI (faster than Flask) + Angular or Next.js frontend for enterprise-grade reliability.
-
-
-# **10\. Legal Requirements - What We Must Not Miss**
-
-
-| **Priority** | These are not optional features. Missing any of these would allow a judge or a real school to reject the platform on legal grounds. |
-| ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
-
-
-## **GDPR - Mandatory features**
-
-
-| **Legal requirement**        | **What the app must do**                                                                                                                                                                                     |
-| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Explicit consent             | A clear, unticked checkbox on registration. Text must state exactly what data is collected, why, how long it is kept, and who can see it. Cannot be buried in terms and conditions.                          |
-| Special Category Data        | Child health data (medication, diagnosis) is the strictest category under GDPR Article 9. It can only be collected with explicit parental consent for a specific, stated purpose.                            |
-| Data minimisation            | Only collect what is strictly necessary. Do not ask for the diagnosis or condition name unless it directly affects the care instructions. Medication name, dose, timing, and emergency steps are sufficient. |
-| Right to erasure             | Parent must be able to delete their child's profile and all associated data at any time. This must be a visible button, not a support request.                                                               |
-| Data retention policy        | State clearly how long data is held. Suggested: data is deleted 30 days after the child's profile is deactivated or the family requests deletion.                                                            |
-| No AI medical interpretation | The AI must never read, paraphrase, or summarise the attached prescription document. The original document is stored as-is for the BoM human reviewer only.                                                  |
-| Age of digital consent       | In Ireland this is 16. All children on the platform are under 16. Parental consent is therefore mandatory for every child profile - no exceptions.                                                           |
-| Data stored in EU            | All data must be hosted on EU servers. GCP has a Dublin region (europe-west1) - use this explicitly.                                                                                                         |
-
-
-## **EU AI Act - Minimal risk positioning**
-
-
-| **Requirement**                      | **How CarePath AI complies**                                                                                                                                                      |
-| ------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Transparency                         | Users must always know they are interacting with AI. Every AI-generated letter must be clearly labelled: 'This letter was drafted by AI. Please review carefully before sending.' |
-| Human oversight                      | Every AI output requires explicit human approval before it is used. No AI action takes effect without a parent, principal, or SNA clicking Approve.                               |
-| No medical decision-making           | AI never decides, recommends, or interprets medication. It formats and communicates instructions written by a registered GP. This keeps the app in the minimal risk category.     |
-| No manipulation of vulnerable groups | The app must not use persuasive design against the interests of children or parents. No dark patterns, no urgency manipulation.                                                   |
-
-
-## **Irish School Policy - Must include**
-
-
-- The combined BoM request and indemnity form must match the format used by Irish schools (based on CPSMA/IPB insurance requirements).
-- The platform must make clear that no staff member is obligated to participate - the volunteer workflow must be genuinely opt-in.
-- Training confirmation must be logged before the care plan activates - this is required by DES Circular 0030/2014.
-- Every medication administration must be timestamped - this satisfies the written record requirement in school medication policies.
-- The emergency instructions shown to the SNA must be the exact words typed by the parent from the GP letter - no AI rewording.
-
-
-## **What data to collect - and what not to**
-
-
-| **Collect this**<br><br>Child's full name<br><br>Date of birth<br><br>School name and class<br><br>Parent / guardian name<br><br>Parent email and phone<br><br>Two emergency contact numbers<br><br>GP name and phone<br><br>Medication name (exact as prescribed)<br><br>Dose and timing (typed from GP letter)<br><br>Symptoms to watch for (typed from GP letter)<br><br>Emergency procedure (typed from GP letter)<br><br>GP letter as attachment (for BoM human review only) | **Do NOT collect this**<br><br>Diagnosis or condition name (unless essential for emergency procedure)<br><br>Any data not directly needed for the care plan<br><br>Data shared with third parties or advertisers<br><br>Parent's financial information<br><br>Biometric data of any kind<br><br>Anything AI has read or paraphrased from the GP letter |
-| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-
-
-# **11\. Core MVP Scope for April 14th**
-
-
-**Build these features only.**
-
+**Built first:**
 
 - Parent registration with GDPR consent checkbox
-- Medication details input form (typed manually - no AI document reading)
-- AI-generated BoM letter - parent reviews and approves in an editable text box
-- Digital indemnity signature (simple checkbox with timestamp)
-- SNA dashboard - view care card, receive timed alert, tap to confirm dose
-- Parent status tracker - shows which stage the request is at
-- Parent confirmation notification - quiet message when dose is confirmed
-- Escalation logic - second alert after 10 mins, principal alert after 20 mins
-- Emergency button - shows instructions and one-tap call to parent
+- Medication details form (typed manually, no AI document reading)
+- AI-generated BoM letter, reviewed and approved by the parent in an editable text box
+- Digital indemnity signature (checkbox with timestamp)
+- SNA dashboard: care card, timed alert, tap to confirm dose
+- Parent status tracker
+- Parent confirmation notification
+- Escalation logic: second alert after 10 minutes, principal alert after 20
+- Emergency button with instructions and one-tap call to the parent
 
-
-| **Do not build for MVP** | Annual renewal, BoM chatbot, Aladdin integration, push notifications (use email for demo), mobile app (web browser is fine for demo), real authentication system (simple email/password is enough). |
-| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-
-
-# **12\. The One-Sentence Pitch**
-
-
-_CarePath AI gives Irish schools the legal infrastructure - the letters, the forms, the records, and the reminders - that makes it safe and easy for them to say yes to a child's health needs._
-
-
-_Document prepared for CarePath AI collaborators. For questions, raise an issue on the GitHub repo: CapePath-AI._
+**Deliberately left out:** annual renewal, BoM chatbot, Aladdin integration, push notifications (email for the demo), a native mobile app, and a full authentication system.
